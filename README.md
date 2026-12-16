@@ -1,5 +1,6 @@
 # Golden Path de plataforma de IA — Plantilla de API de clientes
 
+
 Este repositorio ofrece un **Golden Path** reutilizable para crear un microservicio REST con prácticas de ingeniería consistentes. Está diseñado para un laboratorio práctico de Platform Engineering y desarrollo asistido por IA: los desarrolladores parten de un servicio funcional, ejecutan controles repetibles de integración continua y análisis estático, usan instrucciones de GitHub Copilot específicas del repositorio y miden la experiencia con indicadores de experiencia del desarrollador (DevEx).
 
 > **Estado y alcance:** es una plantilla educativa inicial, no una plataforma lista para producción. La API utiliza datos de ejemplo en memoria. Antes de usarla en producción, revisa los controles de seguridad, fija las acciones de GitHub a SHA completos de confirmación e incorpora responsables, reglas del repositorio, autenticación, persistencia, observabilidad y despliegue.
